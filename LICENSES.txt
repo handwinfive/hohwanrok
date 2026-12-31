@@ -11,7 +11,7 @@
 6. 글꼴: 동해독도(East Sea Dokdo), 송명(Song Myung), 고운바탕(Gowun Batang). SIL Open Font License 1.1. 화면에 쓰는 글자만 남겨 담았습니다. https://openfontlicense.org
 
 7. 인공지능으로 만든 모델과 그림
-   차돌, 창귀 셋, 도깨비, 들개, 멧돼지의 겉모습은 직접 뽑은 원화를 TRELLIS.2(Microsoft, MIT License, https://github.com/microsoft/TRELLIS.2)로 입체로 만든 뒤, 털과 옷감, 뼈대, 색을 새로 다듬었습니다.
+   차돌, 해솔, 묵연, 창귀 셋, 도깨비, 들개, 멧돼지와 초가, 장승, 돌호랑이의 겉모습은 직접 뽑은 원화를 TRELLIS.2(Microsoft, MIT License, https://github.com/microsoft/TRELLIS.2)로 입체로 만든 뒤, 털과 옷감, 뼈대, 색을 새로 다듬었습니다.
    원화, 부적 그림 12장, 머리말 그림 5장은 Wan 2.2 T2V A14B(Alibaba Wan 팀, Apache License 2.0, https://github.com/Wan-Video/Wan2.2)로 뽑아 손질했습니다.
    입체로 만들 때 배경 지우기에 BiRefNet(MIT License), 그림 읽기에 DINOv3(Meta, DINOv3 License)를 함께 썼습니다. 이 묶음에 인공지능 모델 자체는 들어 있지 않습니다.
 

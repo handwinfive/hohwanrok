@@ -147,3 +147,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .sbody{overflow:hidden}
 .pr.red{background:linear-gradient(90deg,rgba(150,28,16,.35),rgba(158,30,17,.95) 18%,rgba(158,30,17,.95) 82%,rgba(150,28,16,.35));color:#fff0d2}
 .pr.no{background:rgba(240,220,180,.08)}
+#title.hide{display:none}
+#pick{position:absolute;inset:0;background:linear-gradient(270deg,rgba(4,7,10,.80),rgba(4,7,10,.55) 40%,transparent 62%)}
+.pk{position:absolute;right:calc(max(var(--sr),14px) + 14px*var(--u));top:50%;transform:translateY(-50%);width:min(calc(372px*var(--u)),52%);display:flex;flex-direction:column;gap:calc(8px*var(--u));animation:fi .5s both}
+.ptabs{display:flex;gap:calc(6px*var(--u))}.ptab{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(1px*var(--u));min-height:calc(62px*var(--u));padding:calc(4px*var(--u)) 0;background:rgba(240,220,180,.08);color:#cdbf9f}
+.ptab b{font:400 calc(34px*var(--u))/1 Dokdo}.ptab small{font:400 calc(13px*var(--u))/1.2 Batang}.ptab.on{background:#e9d8b2;color:#1b1410}
+.pinfo{display:flex;flex-direction:column;gap:calc(8px*var(--u));padding:calc(4px*var(--u)) calc(2px*var(--u))}.pinfo p{margin:0}.pd{font:400 calc(16px*var(--u))/1.45 Myung;color:#f3e6c8}.pl{font:400 calc(14px*var(--u))/1.4 Batang;color:#ffd98a}
+.pbs{display:flex;gap:calc(14px*var(--u))}.pb{display:flex;align-items:center;gap:calc(5px*var(--u));font:400 calc(13px*var(--u))/1 Batang;color:#d9cba8}.pb i{display:flex;gap:2px}.pb s{width:calc(8px*var(--u));height:calc(11px*var(--u));background:rgba(240,220,180,.18);transform:skewX(-12deg)}.pb s.on{background:#d0452b}
+.psk{display:flex;gap:calc(6px*var(--u))}.psk>div{flex:1;display:flex;flex-direction:column;align-items:center;gap:calc(4px*var(--u));font:400 calc(13px*var(--u))/1.2 Batang;color:#e8dcc0;text-align:center;word-break:keep-all}.psk .pic{width:calc(42px*var(--u));height:calc(42px*var(--u));border-radius:50%;background:rgba(8,10,12,.75);display:grid;place-items:center;border:1px solid rgba(233,216,178,.35)}.psk svg{width:62%;fill:#f3e6c8}
+.pk .row{display:flex;gap:calc(8px*var(--u));justify-content:flex-end}
