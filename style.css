@@ -128,6 +128,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .it .pic svg{width:74%;height:74%;fill:#2a1a12}
 .it .pic img{width:100%;height:100%;object-fit:contain}
 .it .pic em{font:400 calc(21px*var(--u))/1 Dokdo;font-style:normal}
+.gear{padding:calc(5px*var(--u)) 0}
+.gear .pic{width:calc(65px*var(--u));height:calc(65px*var(--u))}
+.nx0{flex:none;width:calc(77px*var(--u))}
+.gear .pic.nx{opacity:.92;width:calc(56px*var(--u));height:calc(56px*var(--u));box-shadow:inset 0 0 12px rgba(90,50,10,.6),0 0 0 1px rgba(232,176,74,.7)}
+.it .to{flex:none;width:0;height:0;margin:0 calc(-5px*var(--u));border:calc(7px*var(--u)) solid transparent;border-left-color:#e8b04a;border-right:0}
+.gear .pips{display:flex;margin:calc(4px*var(--u)) 0 0 calc(3px*var(--u))}
 .it .tx{flex:1;min-width:0}
 .it .tx b{font:400 calc(22px*var(--u))/1.1 Dokdo;color:#f6ead0}
 .it .tx p{font:400 calc(13.5px*var(--u))/1.45 Batang;margin:calc(2px*var(--u)) 0 0;color:#cbbd9f}
